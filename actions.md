@@ -1,3 +1,6 @@
+* post message
+  * webhook
+  * message
 * set Value (sets hunger, blood potency and/or default webhook)
   * globalwebhook
   * char.ID
