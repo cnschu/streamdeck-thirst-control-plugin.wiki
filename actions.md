@@ -1,4 +1,4 @@
-* post message
+* sendMessage
   * webhook
   * message
 * set Value (sets hunger, blood potency and/or default webhook)
