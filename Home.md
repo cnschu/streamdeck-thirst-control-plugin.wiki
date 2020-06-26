@@ -1,5 +1,5 @@
 # Use Cases
-* post message to discord channel
+* post message to discord channel (done)
 * set default webhook
 * set hunger for a character
 * set blood potency for a character
