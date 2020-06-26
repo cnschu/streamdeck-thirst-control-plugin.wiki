@@ -1,11 +1,13 @@
-* sendMessage
+* sendmessage
   * webhook
   * message
-* set Value (sets hunger, blood potency and/or default webhook)
+* sethunger
   * globalwebhook
   * char.ID
-  * char.hunger
-  * char.ploodpotency
+  * char.hunger (0-5)
+* setbloodpotency 
+  * char.ID
+  * char.bloodpotency
 * roll w/o hunger and blood potency
   * char.ID
   * webhook
