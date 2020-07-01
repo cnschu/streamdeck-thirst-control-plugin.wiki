@@ -1,8 +1,8 @@
 # Use Cases
 * post message to discord channel (done)
 * set default webhook
-* set hunger
-* increase hunger
+* set hunger (done)
+* increase hunger (done)
 * decrease hunger
 * display Hunger on streamdeck
 * set blood potency
