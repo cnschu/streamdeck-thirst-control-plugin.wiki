@@ -1,11 +1,17 @@
 # Use Cases
 * post message to discord channel (done)
 * set default webhook
-* set hunger for a character
-* set blood potency for a character
-* roll w/o hunger for a character
-* roll w/ hunger for a character
-* roll for discipline (blood potency and hunger) for a character
+* set hunger
+* increase hunger
+* decrease hunger
+* display Hunger on streamdeck
+* set blood potency
+* increase blood potency
+* decrease blood potency
+* display blood potency on streamdeck
+* roll w/o hunger
+* roll w/ hunger
+* roll for discipline (blood potency and hunger)
 
 resulting actions: [[actions]]
 
