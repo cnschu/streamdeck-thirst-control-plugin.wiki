@@ -1,9 +1,9 @@
 * sendmessage (done)
   * webhook
   * message
-* sethunger
+* sethunger (done)
   * hunger (0-5)
-* increasehunger
+* increasehunger (done)
 * decreasehunger
 * displayhunger
 * setbloodpotency 
