@@ -5,7 +5,7 @@
    * (**done**) set hunger
    * (**done**) increase hunger
    * (**done**) decrease hunger
-   * display Hunger on streamdeck as a number
+   * (**done**) display Hunger on streamdeck as a number
    * display Hunger on streamdeck as a bar/gauge
    * display Hunger on streamdeck as a line of lit-up buttons
 * Blood potency
