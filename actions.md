@@ -1,11 +1,11 @@
-* sendmessage (done)
+* (**done**) sendmessage
   * webhook
   * message
-* sethunger (done)
+* (**done**) sethunger
   * hunger (0-5)
-* increasehunger (done)
-* decreasehunger
-* displayhunger
+* (**done**) increasehunger
+* (**done**) decreasehunger
+* (**done**) displayhunger
 * setbloodpotency 
   * bloodpotency
 * increasebloodpotency
