@@ -1,10 +1,10 @@
 # Use Cases
-* post message to discord channel (**done**)
+* (**done**) post message to discord channel
 * set default webhook
 * Hunger
-   * set hunger (**done**)
-   * increase hunger (**done**)
-   * decrease hunger (**done**)
+   * (**done**) set hunger
+   * (**done**) increase hunger
+   * (**done**) decrease hunger
    * display Hunger on streamdeck as a number
    * display Hunger on streamdeck as a bar/gauge
    * display Hunger on streamdeck as a line of lit-up buttons
