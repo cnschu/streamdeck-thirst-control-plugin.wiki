@@ -11,7 +11,7 @@
 * increasebloodpotency
 * decreasebloodpotency
 * displaybloodpotency
-* roll w/o hunger and blood potency
+* (**done**) rollflat
   * webhook
   * dice
 * roll w/ hunger
