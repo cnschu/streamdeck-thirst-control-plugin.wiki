@@ -15,7 +15,7 @@
    * display blood potency on streamdeck as a number
 * Roll
    * (**done**) roll w/o hunger
-   * roll w/ hunger
+   * (**done**) roll w/ hunger
    * roll for discipline (blood potency and hunger)
 
 resulting actions: [[actions]]
