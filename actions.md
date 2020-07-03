@@ -14,7 +14,7 @@
 * (**done**) rollflat
   * webhook
   * dice
-* roll w/ hunger
+* (**done**)rollhunger
   * webhook
   * dice
 * roll discipline (w/ hunger and blood potency)
