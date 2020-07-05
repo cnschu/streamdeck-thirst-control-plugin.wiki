@@ -16,7 +16,7 @@
 * Roll
    * (**done**) roll w/o hunger
    * (**done**) roll w/ hunger
-   * roll for discipline (blood potency and hunger)
+   * (**done**) roll for discipline (blood potency and hunger)
 
 resulting actions: [[actions]]
 
