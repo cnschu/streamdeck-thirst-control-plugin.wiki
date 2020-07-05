@@ -6,11 +6,11 @@
 * (**done**) increasehunger
 * (**done**) decreasehunger
 * (**done**) displayhunger
-* setbloodpotency 
+* (**done**) setbp
   * bloodpotency
-* increasebloodpotency
-* decreasebloodpotency
-* displaybloodpotency
+* (**done**) incbp
+* (**done**) decbp
+* (**done**) dispbp
 * (**done**) rollflat
   * webhook
   * dice
