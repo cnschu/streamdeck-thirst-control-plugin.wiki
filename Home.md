@@ -9,10 +9,10 @@
    * display Hunger on streamdeck as a bar/gauge
    * display Hunger on streamdeck as a line of lit-up buttons
 * Blood potency
-   * set blood potency
-   * increase blood potency
-   * decrease blood potency
-   * display blood potency on streamdeck as a number
+   * (**done**) set blood potency
+   * (**done**) increase blood potency
+   * (**done**) decrease blood potency
+   * (**done**) display blood potency on streamdeck as a number
 * Roll
    * (**done**) roll w/o hunger
    * (**done**) roll w/ hunger
