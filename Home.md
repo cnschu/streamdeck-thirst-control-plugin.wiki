@@ -1,6 +1,7 @@
 # Use Cases
 * (**done**) post message to discord channel
 * set default webhook
+* toggle blood surge
 * Hunger
    * (**done**) set hunger
    * (**done**) increase hunger
